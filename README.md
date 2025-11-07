@@ -1,16 +1,51 @@
-# flutter_3awan_caferesto_app
+# Flutter 3awan Cafe & Resto App
 
-A new Flutter project.
+Aplikasi Flutter ini merupakan aplikasi kasir sederhana untuk cafe atau restoran bernama **3awan Cafe & Resto**. Aplikasi ini memungkinkan pengguna untuk melihat daftar menu dan menambahkan pesanan ke keranjang.
 
-## Getting Started
+## Fitur Utama
 
-This project is a starting point for a Flutter application.
+- Menampilkan daftar menu dengan informasi:
+  - Nama menu
+  - Harga
+  - Gambar menu
+- Menambahkan menu ke keranjang
+- Mengubah jumlah pesanan di keranjang (tambah / kurang)
+- Menampilkan total harga pesanan
+- Pilihan metode pembayaran:
+  - Tunai
+  - QRIS
+- Clean dan modern UI dengan Flutter
 
-A few resources to get you started if this is your first Flutter project:
+## Struktur Folder
+<img width="482" height="229" alt="image" src="https://github.com/user-attachments/assets/961890fc-b52e-49fd-87a4-a9b0bd4c8218" />
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Teknologi yang Digunakan
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- Flutter
+- Dart
+- Provider (state management)
+- HTTP (API requests)
+
+## Cara Menjalankan Aplikasi
+
+Clone repository:
+
+```bash
+git clone https://github.com/Faiz-bot-maker/flutter-3awan-cafe.git
+cd flutter-3awan-cafe
+
+Install dependencies:
+flutter pub get
+
+Jalankan aplikasi di emulator atau perangkat fisik:
+flutter run
+Build APK
+
+Untuk membuild APK release:
+flutter build apk --release
+APK akan tersedia di: build/app/outputs/flutter-apk/app-release.apk
+
+Catatan :
+Fitur transaksi (menyimpan ke database) belum diimplementasikan. Aplikasi hanya mendukung pemilihan menu dan pembayaran secara simulasi.
+
+UI sudah responsive dan dapat digunakan di berbagai ukuran layar.
